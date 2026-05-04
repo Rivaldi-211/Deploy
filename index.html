@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title>Toko Donat</title>
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;700&display=swap" rel="stylesheet">
+
+    <!-- Style -->
+    <link rel="stylesheet" href="style.css">
+
+    <!--Feathers icon-->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+</head>
+
+<body>
+
+    <!--Navbar-->
+    <nav class="navbar">
+        <a href="#" class="navbar-logo">Donat <span>Mama </span><span>Valdi</span></a>
+
+        <div class="navbar-nav">
+            <a href="#">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#kontak">Kontak</a>
+        </div>
+
+        <div class="navbar-extra">
+            <a href="#" id="search"><i data-feather="search"></i></a>
+            <a href="#" id="shopping-cart"><i data-feather="shopping-cart"></i></a>
+            <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+        </div>
+
+    </nav>
+
+    <!-- Hero Section start -->
+    <section class="hero" id="home">
+        <main class="content">
+            <h1>Nikmati kelembutan <span>Donat</span> Mama Valdi</h1>
+            <p>Donut buatan sendiri tanpa bahan pengawet</p>
+            <div class="buttons">
+            <a href="#" class="cta">Pesan sekarang</a>
+            </div>
+        </main>
+    </section>
+    <!-- Hero Section end -->
+
+    <!-- Menu Section Start -->
+     <section id="menu" class="menu">
+        <h2><span>Menu</span> Kami</h2>
+        <div class="container">
+            <div class="menu-card">
+                <img src="ogDonuts.jpg" alt="OG DOnuts" class="menu-img">
+                <div class="menu-content">
+                 <div class="menu-header">
+                    <h3>Original Donuts</h3>
+                    <span class="harga">Rp 8.000</span>
+                </div>
+                <button class="order-btn">Tambah ke pesanan</button>
+               </div>
+            </div>
+            <div class="menu-card">
+                <img src="d_coklat.jpg" alt="Donut Coklat" class="menu-img">
+                <div class="menu-content">
+                 <div class="menu-header">
+                    <h3>Chocolate Donuts</h3>
+                    <span class="harga">Rp 10.000</span>
+                </div>
+                <button class="order-btn">Tambah ke pesanan</button>
+               </div>
+            </div>
+            <div class="menu-card">
+                <img src="PowderD.jpg" alt="Donut Powder" class="menu-img">
+                <div class="menu-content">
+                 <div class="menu-header">
+                    <h3>Powder Donuts</h3>
+                    <span class="harga">Rp 12.000</span>
+                </div>
+                <button class="order-btn">Tambah ke pesanan</button>
+               </div>
+            </div>
+        </div>
+     </section>
+    <!-- Menu Section End -->
+<!-- Kontak Section Start-->
+ <section class="kontak" id="kontak">
+    <h2><span>Hubungi</span> Kami</h2>
+    <p>Silahkan hubungi kontak dibawah ini jika ada kritik dan saran</p>
+    <p>081234567890</p>
+</section>
+ <!-- Kontak Section End-->
+    <!--Shopping Cart Start -->
+    <section class="shopping-cart" id="shopping-cart">
+        <div class="cart">
+            <h2 class="cart-title">
+                Keranjang kamu
+            </h2>
+            <div class="cart-content">
+                <div class="cart-box">
+                    <img src="ogDonuts.jpg" class="cart-img">
+                    <div class="cart-detail">
+                        <h2 class="cart-product-title">Original Donuts</h2>
+                        <span class="cart-price">Rp 8.000</span>
+                        <div class="cart-quantity">
+                            <button id="decrement">-</button>
+                            <span class="number">1</span>
+                            <button id="increment">+</button>
+                        </div>
+                    </div>
+                    <i class="ri-delete-bin-line cart-remove"></i> 
+                </div>
+            </div>
+            <div class="total-title">Total</div>
+            <div class="total-price">$0</div>
+        </div>
+        <button class="btn-buy">Buy Now</button>
+        <i class="ri-close-line" data-feather="x-circle"></i>
+    </section>
+
+
+
+
+    <!--Shopping Cart End-->
+
+<!--Feathers Icon-->
+<script>
+      feather.replace();
+</script>
+
+<!-- JavaScript  -->
+ <script src="script.js"></script>
+
+</body>
+
+
+</html>
